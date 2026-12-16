@@ -142,7 +142,3 @@ course, and the original nand2tetris specifications by Noam Nisan and Shimon
 Schocken. The headers reference
 [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
 
-The Python sources, launcher, and Makefile are preserved from the uploaded
-Project 8 submission. This README, `.gitignore`, and the small Fibonacci demo
-were added with AI assistance when preparing the repository. Submission-only
-personal identifiers were removed from `AUTHORS`.
